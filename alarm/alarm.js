@@ -38,7 +38,7 @@ if (openedFromWelcome) {
    Never publish a real token in a public website.
 ===================================================== */
 
-const PUSHBULLET_API_KEY = "o.WUuE3WFafXzFJJK53ASezTwvw1g8RSTV";
+const PUSHBULLET_API_KEY = "o.q2hehJw5TsAf1lSZpkkWvcCfzvajS3wy";
 
 
 /* =====================================================
