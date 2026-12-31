@@ -84,10 +84,10 @@ async function tellAzeem() {
                 },
                 body: JSON.stringify({
                     type: "note",
-                    title: "💗 Noor is online",
+                    title: "💗 Jaan is online",
                     body:
-                        "Noor is online and wants to talk to you. " +
-                        "She pressed the button to let you know she's here. 🌸"
+                        "Jana is online and wants to talk to you. " +
+                        "She pressed the bell. 🌸"
                 })
             }
         );
